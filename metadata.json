@@ -1,0 +1,8 @@
+{
+  "name": "VinoVault AI",
+  "description": "An elegant, AI-powered wine cellar management application. Track your collection, analyze cellar statistics, and use the integrated AI Sommelier to identify labels and get pairing suggestions.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
